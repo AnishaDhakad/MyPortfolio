@@ -1,107 +1,205 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <title>Your Name | Java Full Stack Developer</title>
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <style>
-        body {
-            font-family: Arial, sans-serif;
-            margin: 0;
-            background: #f4f6f8;
-            color: #333;
-        }
-        header {
-            background: #1f2937;
-            color: #fff;
-            padding: 40px 20px;
-            text-align: center;
-        }
-        header h1 { margin: 0; font-size: 36px; }
-        header p { margin-top: 10px; font-size: 18px; }
-        section {
-            padding: 40px 20px;
-            max-width: 1000px;
-            margin: auto;
-        }
-        h2 { color: #1f2937; }
-        .skills span {
-            display: inline-block;
-            background: #e5e7eb;
-            padding: 8px 12px;
-            margin: 6px;
-            border-radius: 6px;
-        }
-        .project {
-            background: #fff;
-            padding: 20px;
-            margin: 20px 0;
-            border-radius: 8px;
-            box-shadow: 0 2px 6px rgba(0,0,0,0.1);
-        }
-        footer {
-            background: #1f2937;
-            color: #fff;
-            text-align: center;
-            padding: 20px;
-        }
-        a { color: #2563eb; text-decoration: none; }
-    </style>
+  <meta charset="UTF-8" />
+  <title>Your Name | Java Full Stack Developer</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(120deg, #0f172a, #020617);
+      color: #e5e7eb;
+      line-height: 1.6;
+    }
+    a { text-decoration: none; color: #38bdf8; }
+
+    /* Header */
+    header {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 40px 20px;
+    }
+    header h1 {
+      font-size: 3rem;
+      font-weight: 700;
+      color: #fff;
+    }
+    header h1 span { color: #38bdf8; }
+    header p {
+      margin-top: 15px;
+      font-size: 1.2rem;
+      color: #cbd5f5;
+    }
+    .btn {
+      display: inline-block;
+      margin-top: 25px;
+      padding: 12px 28px;
+      border-radius: 30px;
+      background: linear-gradient(90deg, #38bdf8, #6366f1);
+      color: #020617;
+      font-weight: 600;
+    }
+
+    /* Sections */
+    section {
+      max-width: 1100px;
+      margin: auto;
+      padding: 80px 20px;
+    }
+    h2 {
+      font-size: 2.2rem;
+      margin-bottom: 20px;
+      color: #fff;
+      text-align: center;
+    }
+    h2::after {
+      content: '';
+      width: 80px;
+      height: 4px;
+      background: #38bdf8;
+      display: block;
+      margin: 12px auto 0;
+      border-radius: 2px;
+    }
+
+    /* About */
+    .about {
+      text-align: center;
+      color: #cbd5f5;
+      font-size: 1.05rem;
+    }
+
+    /* Skills */
+    .skills {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+      gap: 15px;
+      margin-top: 40px;
+    }
+    .skill {
+      background: rgba(255,255,255,0.06);
+      padding: 15px;
+      border-radius: 12px;
+      text-align: center;
+      font-weight: 500;
+      transition: transform 0.3s;
+    }
+    .skill:hover { transform: translateY(-6px); }
+
+    /* Projects */
+    .projects {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 25px;
+      margin-top: 40px;
+    }
+    .project {
+      background: rgba(255,255,255,0.07);
+      padding: 25px;
+      border-radius: 18px;
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+    .project:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 20px 40px rgba(0,0,0,0.4);
+    }
+    .project h3 { color: #fff; margin-bottom: 10px; }
+    .project p { color: #cbd5f5; font-size: 0.95rem; }
+
+    /* Contact */
+    .contact {
+      text-align: center;
+      font-size: 1.05rem;
+    }
+
+    footer {
+      background: #020617;
+      text-align: center;
+      padding: 20px;
+      color: #94a3b8;
+      font-size: 0.9rem;
+    }
+  </style>
 </head>
 <body>
 
 <header>
-    <h1>Your Name</h1>
+  <div>
+    <h1>Hi, I'm <span>Anisha Dhakad</span></h1>
     <p>Java Full Stack Developer | Fresher</p>
+    <a href="#projects" class="btn">View My Work</a>
+  </div>
 </header>
 
 <section>
-    <h2>About Me</h2>
-    <p>
-        I am a Java Full Stack Developer with knowledge of Core Java, Servlets, JSP, and basic frontend technologies.
-        I am passionate about building web applications and continuously learning new technologies.
-    </p>
+  <h2>About Me</h2>
+  <p class="about">
+    I am a passionate Java Full Stack Developer with strong knowledge of Core Java,
+    JSP, Servlets, JDBC, and MySQL. I enjoy building real-world web applications and
+    continuously improving my skills to become industry-ready.
+  </p>
 </section>
 
 <section>
-    <h2>Skills</h2>
-    <div class="skills">
-        <span>Java</span>
-        <span>JSP & Servlets</span>
-        <span>JDBC</span>
-        <span>HTML</span>
-        <span>CSS</span>
-        <span>JavaScript</span>
-        <span>MySQL</span>
-        <span>Git & GitHub</span>
+  <h2>Skills</h2>
+  <div class="skills">
+    <div class="skill">Java</div>
+    <div class="skill">JSP & Servlets</div>
+    <div class="skill">JDBC</div>
+    <div class="skill">HTML</div>
+    <div class="skill">CSS</div>
+    <div class="skill">JavaScript</div>
+    <div class="skill">MySQL</div>
+    <div class="skill">Git & GitHub</div>
+  </div>
+</section>
+
+<section id="projects">
+  <h2>Projects</h2>
+  <div class="projects">
+    <div class="project">
+      <h3>TaskComplete Web Application</h3>
+      <p>
+        A Java-based web application developed using JSP, Servlets, and MySQL.
+        It allows users to manage tasks with database connectivity.
+      </p>
+      <p><a href="#">GitHub Repository →</a></p>
     </div>
-</section>
-
-<section>
-    <h2>Projects</h2>
+      <div class="project">
+      <h3>WordSculptor Website</h3>
+      <p>
+          It is used for text analysis. it can perform the operations like finding
+          unique wordlist, wordcount, alphabets counts, remove unnessesary characters etc.
+       </p>
+    </div>
 
     <div class="project">
-        <h3>TaskComplete Web Application</h3>
-        <p>
-            A Java-based web application developed using JSP, Servlets, and MySQL.
-            It allows users to submit and manage tasks with database connectivity.
-        </p>
-        <p>
-            <strong>GitHub:</strong> <a href="#">Add your repo link</a>
-        </p>
+      <h3>User Management System</h3>
+      <p>
+        A CRUD-based web project where admins can add, update, and delete users
+        using Java, JDBC, and MySQL.
+      </p>
+      <p><a href="#">GitHub Repository →</a></p>
     </div>
-
+  </div>
 </section>
 
 <section>
-    <h2>Contact</h2>
-    <p>Email: yourname@email.com</p>
-    <p>GitHub: <a href="#">https://github.com/yourusername</a></p>
-    <p>LinkedIn: <a href="#">https://linkedin.com/in/yourprofile</a></p>
+  <h2>Contact</h2>
+  <div class="contact">
+    <p>Email: anishadhakad2003@gmail.com</p>
+    <p>GitHub: <a href="#">github.com/AnishaDhakad</a></p>
+    <p>LinkedIn: <a href="#">www.linkedin.com/in/anisha-dhakad-2a64522aa</a></p>
+  </div>
 </section>
 
 <footer>
-    <p>© 2025 Your Name | Portfolio</p>
+  <p>© 2025 Anisha Dhakad | Java Full Stack Developer</p>
 </footer>
 
 </body>
